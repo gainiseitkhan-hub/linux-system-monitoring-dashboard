@@ -2,3 +2,8 @@ logs/*
 !logs/.gitkeep
 reports/*
 !reports/.gitkeep
+.DS_Store
+*.swp
+*.swo
+*~
+.env
